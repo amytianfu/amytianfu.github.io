@@ -1,0 +1,41 @@
+{
+  "capitaliq": {
+    "api_key": "YOUR_CAPITALIQ_API_KEY",
+    "username": "YOUR_CAPITALIQ_USERNAME",
+    "password": "YOUR_CAPITALIQ_PASSWORD",
+    "base_url": "https://api-ciq.marketintelligence.spglobal.com"
+  },
+  "tegus": {
+    "api_key": "YOUR_TEGUS_API_KEY",
+    "base_url": "https://api.tegus.com"
+  },
+  "openai": {
+    "api_key": "YOUR_OPENAI_API_KEY",
+    "model": "gpt-4-turbo-preview"
+  },
+  "output": {
+    "directory": "./output",
+    "format": "both"
+  },
+  "summarization": {
+    "max_length": 500,
+    "focus_areas": [
+      "financial performance",
+      "strategic initiatives",
+      "market trends",
+      "competitive landscape",
+      "regulatory changes",
+      "product launches",
+      "management commentary",
+      "guidance updates"
+    ]
+  },
+  "filtering": {
+    "min_report_pages": 2,
+    "exclude_keywords": [
+      "spam",
+      "advertisement"
+    ],
+    "preferred_analysts": []
+  }
+}

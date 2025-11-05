@@ -1,0 +1,44 @@
+# Environment and configuration files with credentials
+.env
+config.json
+
+# Output directory with downloaded reports
+output/
+downloads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Downloaded reports and transcripts (keep structure, ignore content)
+reports/*.pdf
+transcripts/*.txt
+summaries/*.json
+summaries/*.csv
+
+# Temporary files
+*.tmp
+temp/

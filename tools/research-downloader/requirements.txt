@@ -1,0 +1,45 @@
+# Core dependencies for Research Summarizer Tool
+
+# HTTP requests and API interactions
+requests>=2.31.0
+
+# HTML parsing (for web scraping if needed)
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Data handling and analysis
+pandas>=2.1.0
+numpy>=1.24.0
+
+# AI/NLP for summarization
+openai>=1.6.0
+
+# PDF processing (for CapitalIQ research reports)
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# Document processing
+python-docx>=1.1.0
+
+# Natural language processing (alternative to OpenAI)
+nltk>=3.8.0
+transformers>=4.35.0  # For local AI models if needed
+
+# Data export
+openpyxl>=3.1.0  # For Excel export
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Logging and monitoring
+colorlog>=6.8.0
+
+# Date/time utilities
+python-dateutil>=2.8.2
+
+# Optional: Advanced text extraction
+textract>=1.6.5  # Multi-format text extraction
+
+# Optional: Local AI models for summarization
+# sentence-transformers>=2.2.0
+# torch>=2.0.0  # Uncomment if using local transformer models
